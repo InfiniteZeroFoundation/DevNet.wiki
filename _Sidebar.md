@@ -12,3 +12,7 @@
 - [IPFS Layer](IPFS-Layer)
 - [DIN Node](DIN-Node)
 - [Worker Node](Worker-Node)
+
+## Network Roles
+
+- [Model Owner](Model-Owner)
