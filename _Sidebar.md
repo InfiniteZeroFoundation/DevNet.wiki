@@ -5,3 +5,4 @@
 ## DIN Components
 
 - [Platform Contracts](Platform-Contracts)
+- [Task Contracts](Task-Contracts)
