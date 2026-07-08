@@ -17,3 +17,5 @@
 
 - [Model Owner](Model-Owner)
 - [Client](Client)
+- [Auditor](Auditor)
+- [Aggregator](Aggregator)
