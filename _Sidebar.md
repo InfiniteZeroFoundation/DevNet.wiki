@@ -9,6 +9,7 @@
 - [DIN CLI](DIN-CLI)
 - [DIN SDK](DIN-SDK) *(planned)*
 - [DIN Daemon](DIN-Daemon) *(planned)*
+- [DIN Indexer](DIN-Indexer) *(planned)*
 - [IPFS Layer](IPFS-Layer)
 - [DIN Node](DIN-Node)
 - [Worker Node](Worker-Node)
