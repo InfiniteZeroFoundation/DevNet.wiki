@@ -16,3 +16,4 @@
 ## Network Roles
 
 - [Model Owner](Model-Owner)
+- [Client](Client)
