@@ -8,6 +8,7 @@
 - [Task Contracts](Task-Contracts)
 - [DIN CLI](DIN-CLI)
 - [DIN SDK](DIN-SDK) *(planned)*
+- [DIN Daemon](DIN-Daemon) *(planned)*
 - [IPFS Layer](IPFS-Layer)
 - [DIN Node](DIN-Node)
 - [Worker Node](Worker-Node)

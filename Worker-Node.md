@@ -37,7 +37,7 @@ Before a job first runs, the model owner's pinned `requirements.txt` is installe
 
 ## Future work
 
-- Daemon-level isolation (P4): when the `dind` daemon lands, it adds its own key/state isolation on top of this container sandbox for code paths running under the daemon's process context.
+- Daemon-level isolation (P4): when the [DIN Daemon (`dind`)](DIN-Daemon) lands, it adds its own key/state isolation on top of this container sandbox for code paths running under the daemon's process context.
 - Install-step hardening: offline or locked-down dependency installation.
 
 ## Further reading

@@ -15,7 +15,7 @@ Modules slated for extraction:
 
 ## Why it exists
 
-The driver is **`dind`, the DIN daemon** — the planned always-on agentic execution layer that automates network participation (clients, validators, evaluators, model owners) instead of requiring hand-run commands for every GI phase. `dind` needs everything the CLI can do; without an SDK it would have to reimplement all of it. Extracting a shared layer means:
+The driver is **[`dind`, the DIN Daemon](DIN-Daemon)** — the planned always-on agentic execution layer that automates network participation (clients, validators, evaluators, model owners) instead of requiring hand-run commands for every GI phase. `dind` needs everything the CLI can do; without an SDK it would have to reimplement all of it. Extracting a shared layer means:
 
 - the **CLI** and the **daemon** import the same battle-tested code, with no circular dependencies;
 - existing `dincli` commands keep working unchanged during the transition (backward compatibility is an explicit requirement, verified by the existing test suite);
