@@ -19,3 +19,4 @@
 - [Client](Client)
 - [Auditor](Auditor)
 - [Aggregator](Aggregator)
+- [DIN-Representative](DIN-Representative)
