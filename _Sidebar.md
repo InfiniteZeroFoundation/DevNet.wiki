@@ -6,3 +6,4 @@
 
 - [Platform Contracts](Platform-Contracts)
 - [Task Contracts](Task-Contracts)
+- [DIN CLI](DIN-CLI)
