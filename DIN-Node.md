@@ -59,7 +59,7 @@ Planned hardening on top of this baseline: HTTP `/health` endpoint for watchdog 
 
 ## Further reading
 
-- [Operator runbook](https://github.com/InfiniteZeroFoundation/DevNet/blob/main/dincli/docker/node/README.md) — full setup, migration, lifecycle, troubleshooting
-- [Containerization guide](https://github.com/InfiniteZeroFoundation/DevNet/blob/main/Documentation/technical/DINCLI_Containerizaton_Guide.md) — quick build/run/monitor walkthrough
+- [Operator runbook](https://github.com/InfiniteZeroFoundation/DevNet/blob/develop/dincli/docker/node/README.md) — full setup, migration, lifecycle, troubleshooting
+- [Containerization guide](https://github.com/InfiniteZeroFoundation/DevNet/blob/develop/Documentation/technical/testing/containerization-guide.md) — quick build/run/monitor walkthrough
 - [Worker Node](Worker-Node) — the sandboxed execution layer `din-node` spawns
-- [Wallet setup](https://github.com/InfiniteZeroFoundation/DevNet/blob/main/Documentation/guides/wallet-setup.md) — encrypted keystore for production validators
+- [Wallet setup](https://github.com/InfiniteZeroFoundation/DevNet/blob/develop/Documentation/public/guides/wallet-setup.md) — encrypted keystore for production validators

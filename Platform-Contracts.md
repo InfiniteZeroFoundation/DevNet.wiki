@@ -75,6 +75,6 @@ The governed admission gateway for models. Every model on the network is registe
 
 ## Further reading
 
-- [DIN Workflow](https://github.com/InfiniteZeroFoundation/DevNet/blob/main/Documentation/DIN-workflow.md) — narrative walkthrough of these contracts
-- Technical references: [DinCoordinator](https://github.com/InfiniteZeroFoundation/DevNet/blob/main/Documentation/technical/DinCoordinator.md) · [DinToken](https://github.com/InfiniteZeroFoundation/DevNet/blob/main/Documentation/technical/DinToken.md) · [DinValidatorStake](https://github.com/InfiniteZeroFoundation/DevNet/blob/main/Documentation/technical/DinValidatorStake.md) · [DINModelRegistry](https://github.com/InfiniteZeroFoundation/DevNet/blob/main/Documentation/technical/DINModelRegistry.md)
+- [DIN Workflow](https://github.com/InfiniteZeroFoundation/DevNet/blob/develop/Documentation/public/workflows/din-workflow.md) — narrative walkthrough of these contracts
+- Technical references: [DinCoordinator](https://github.com/InfiniteZeroFoundation/DevNet/blob/develop/Documentation/technical/contracts/DinCoordinator.md) · [DinToken](https://github.com/InfiniteZeroFoundation/DevNet/blob/develop/Documentation/technical/contracts/DinToken.md) · [DinValidatorStake](https://github.com/InfiniteZeroFoundation/DevNet/blob/develop/Documentation/technical/contracts/DinValidatorStake.md) · [DINModelRegistry](https://github.com/InfiniteZeroFoundation/DevNet/blob/develop/Documentation/technical/contracts/DINModelRegistry.md)
 - [Task Contracts](Task-Contracts) — the per-model layer these contracts authorize

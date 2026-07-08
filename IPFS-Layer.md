@@ -39,6 +39,6 @@ Content addressing makes caching trivial: same CID, same bytes. `dincli` caches 
 
 ## Further reading
 
-- [IPFS Configuration Guide](https://github.com/InfiniteZeroFoundation/DevNet/blob/main/Documentation/guides/ipfs.md) — full provider reference and migration notes
-- [Setup Guide](https://github.com/InfiniteZeroFoundation/DevNet/blob/main/Documentation/setup.md) — IPFS as part of first-time setup
+- [IPFS Configuration Guide](https://github.com/InfiniteZeroFoundation/DevNet/blob/develop/Documentation/public/guides/ipfs.md) — full provider reference and migration notes
+- [Setup Guide](https://github.com/InfiniteZeroFoundation/DevNet/blob/develop/Documentation/public/setup.md) — IPFS as part of first-time setup
 - [DIN CLI](DIN-CLI) — the component all this traffic flows through

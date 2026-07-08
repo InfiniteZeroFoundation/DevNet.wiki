@@ -72,10 +72,10 @@ dincli model-owner deploy task-auditor    --artifact <DINTaskAuditor.json>
 # confirm it, submit the genesis model, and register the model
 ```
 
-The full step-by-step — including the slasher authorization request channels and the manifest/services setup — is in the [Model Workflow](https://github.com/InfiniteZeroFoundation/DevNet/blob/main/Documentation/Model-workflow.md) guide.
+The full step-by-step — including the slasher authorization request channels and the manifest/services setup — is in the [Model Workflow](https://github.com/InfiniteZeroFoundation/DevNet/blob/develop/Documentation/public/workflows/model-workflow.md) guide.
 
 ## Further reading
 
-- [Model Workflow](https://github.com/InfiniteZeroFoundation/DevNet/blob/main/Documentation/Model-workflow.md) — complete per-model walkthrough with all commands
-- Technical references: [DINTaskCoordinator](https://github.com/InfiniteZeroFoundation/DevNet/blob/main/Documentation/technical/DINTaskCoordinator.md) · [DINTaskAuditor](https://github.com/InfiniteZeroFoundation/DevNet/blob/main/Documentation/technical/DINTaskAuditor.md) · [DINShared](https://github.com/InfiniteZeroFoundation/DevNet/blob/main/Documentation/technical/DINShared.md) (GI state enum & shared interfaces)
+- [Model Workflow](https://github.com/InfiniteZeroFoundation/DevNet/blob/develop/Documentation/public/workflows/model-workflow.md) — complete per-model walkthrough with all commands
+- Technical references: [DINTaskCoordinator](https://github.com/InfiniteZeroFoundation/DevNet/blob/develop/Documentation/technical/contracts/DINTaskCoordinator.md) · [DINTaskAuditor](https://github.com/InfiniteZeroFoundation/DevNet/blob/develop/Documentation/technical/contracts/DINTaskAuditor.md) · [DINShared](https://github.com/InfiniteZeroFoundation/DevNet/blob/develop/Documentation/technical/contracts/DINShared.md) (GI state enum & shared interfaces)
 - [Platform Contracts](Platform-Contracts) — the network-wide layer that authorizes these contracts

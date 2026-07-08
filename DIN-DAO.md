@@ -60,6 +60,6 @@ Design-first: an architecture document precedes the Solidity work, and the contr
 
 - [Governance design doc](https://github.com/InfiniteZeroFoundation/DevNet/blob/develop/Developer/issues/decentralized-governance.md) — governance domains, voting-power rationale, proposal lifecycle
 - [Tracking issue #23](https://github.com/InfiniteZeroFoundation/DevNet/issues/23) — Start DIN-DAO: architecture and deliverables
-- [Current DIN DAO operations](https://github.com/InfiniteZeroFoundation/DevNet/blob/develop/Documentation/dindao.md) — the centralized admin surface the DAO replaces
+- [Current DIN DAO operations](https://github.com/InfiniteZeroFoundation/DevNet/blob/develop/Documentation/public/roles/dindao.md) — the centralized admin surface the DAO replaces
 - [DIN-Representative](DIN-Representative) — the role holding that authority today
 - [Platform Contracts](Platform-Contracts) — the contracts the DAO will govern

@@ -47,10 +47,10 @@ Bounds worth stating explicitly:
 
 ## Path to the DIN-DAO
 
-The role is deliberately built to be handed over: a single transferable admin (`set-admin`, e.g. to a multisig or timelock), atomic fee-setting shaped for governance proposals, and request/approval flows that map naturally onto proposal/vote. Contact channels for model onboarding are listed in the [Model Workflow](https://github.com/InfiniteZeroFoundation/DevNet/blob/main/Documentation/Model-workflow.md#official-contact-channels).
+The role is deliberately built to be handed over: a single transferable admin (`set-admin`, e.g. to a multisig or timelock), atomic fee-setting shaped for governance proposals, and request/approval flows that map naturally onto proposal/vote. Contact channels for model onboarding are listed in the [Model Workflow](https://github.com/InfiniteZeroFoundation/DevNet/blob/develop/Documentation/public/workflows/model-workflow.md#official-contact-channels).
 
 ## Further reading
 
-- [DIN DAO command reference](https://github.com/InfiniteZeroFoundation/DevNet/blob/main/Documentation/dindao.md) — every `dincli dindao` command
+- [DIN DAO command reference](https://github.com/InfiniteZeroFoundation/DevNet/blob/develop/Documentation/public/roles/dindao.md) — every `dincli dindao` command
 - [Platform Contracts](Platform-Contracts) — the contracts this role deploys and administers
 - [Model Owner](Model-Owner) — the counterpart role in the admission flow

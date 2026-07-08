@@ -16,7 +16,7 @@ Each [Global Iteration](Task-Contracts#the-global-iteration-lifecycle), while th
 3. **Submit** — the trained local model is uploaded to IPFS and its CID recorded on-chain in `DINTaskAuditor` (one submission per client per GI). `dincli client lms show-models <model_id>` verifies it landed.
 4. **Get audited** — auditors score the submission against test data; if it passes eligibility and the score threshold, it is approved and aggregated into the next global model.
 
-The client's dataset must be placed at the path `dincli` expects (`<CACHE_DIR>/<network>/model_<model_id>/dataset/clients/<address>/data.pt`); its required format, preprocessing, and training hyperparameters are defined **per model by the model owner** — see the model's client instructions (for the reference MNIST-style model: a list of `(tensor, label)` tuples, [full spec](https://github.com/InfiniteZeroFoundation/DevNet/blob/main/Documentation/guides/clients.md)).
+The client's dataset must be placed at the path `dincli` expects (`<CACHE_DIR>/<network>/model_<model_id>/dataset/clients/<address>/data.pt`); its required format, preprocessing, and training hyperparameters are defined **per model by the model owner** — see the model's client instructions (for the reference MNIST-style model: a list of `(tensor, label)` tuples, [full spec](https://github.com/InfiniteZeroFoundation/DevNet/blob/develop/Documentation/public/guides/client-onboarding.md)).
 
 ## What protects the client
 
@@ -31,7 +31,7 @@ A malicious client can submit garbage or poisoned weights — which is exactly w
 
 ## Further reading
 
-- [Client command reference](https://github.com/InfiniteZeroFoundation/DevNet/blob/main/Documentation/clients.md) — commands, dataset path, workflow
-- [Client instructions (reference model)](https://github.com/InfiniteZeroFoundation/DevNet/blob/main/Documentation/guides/clients.md) — dataset format & hyperparameters for the MNIST-style example
+- [Client command reference](https://github.com/InfiniteZeroFoundation/DevNet/blob/develop/Documentation/public/roles/clients.md) — commands, dataset path, workflow
+- [Client instructions (reference model)](https://github.com/InfiniteZeroFoundation/DevNet/blob/develop/Documentation/public/guides/client-onboarding.md) — dataset format & hyperparameters for the MNIST-style example
 - [Task Contracts](Task-Contracts) — where LMS and evaluation live on-chain
 - [Auditor](Auditor) — the role that scores client submissions

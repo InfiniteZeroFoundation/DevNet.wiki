@@ -43,5 +43,5 @@ Before a job first runs, the model owner's pinned `requirements.txt` is installe
 ## Further reading
 
 - [DIN Node](DIN-Node) — the trusted control plane that spawns workers (and the Docker-socket tradeoff)
-- [Operator runbook](https://github.com/InfiniteZeroFoundation/DevNet/blob/main/dincli/docker/node/README.md) — worker monitoring and cleanup commands
-- [Manifest & Services](https://github.com/InfiniteZeroFoundation/DevNet/blob/main/Documentation/services.md) — the model-owner code that runs inside workers
+- [Operator runbook](https://github.com/InfiniteZeroFoundation/DevNet/blob/develop/dincli/docker/node/README.md) — worker monitoring and cleanup commands
+- [Manifest & Services](https://github.com/InfiniteZeroFoundation/DevNet/blob/develop/Documentation/public/services.md) — the model-owner code that runs inside workers

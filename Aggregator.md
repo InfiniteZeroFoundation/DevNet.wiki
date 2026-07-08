@@ -41,7 +41,7 @@ Slashing is executed by the model's `DINTaskCoordinator` against the aggregator'
 
 ## Further reading
 
-- [Aggregator command reference](https://github.com/InfiniteZeroFoundation/DevNet/blob/main/Documentation/aggregators.md)
+- [Aggregator command reference](https://github.com/InfiniteZeroFoundation/DevNet/blob/develop/Documentation/public/roles/aggregators.md)
 - [Task Contracts](Task-Contracts) — batch formation, CID voting, and finalization on-chain
 - [Platform Contracts](Platform-Contracts) — staking, unbonding, and slashing mechanics
 - [Auditor](Auditor) — the validator role upstream, deciding which models reach aggregation

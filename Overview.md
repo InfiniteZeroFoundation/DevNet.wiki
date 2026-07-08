@@ -50,9 +50,9 @@ This cycle repeats in rounds called **Global Iterations (GI)**, each producing a
 ## Learn more
 
 - [White Paper](https://github.com/InfiniteZeroFoundation/White-Paper)
-- [Getting Started](https://github.com/InfiniteZeroFoundation/devnet/blob/main/Documentation/GettingStarted.md)
-- [DIN Workflow — platform contracts](https://github.com/InfiniteZeroFoundation/devnet/blob/main/Documentation/DIN-workflow.md)
-- [Model Workflow — task contracts & training lifecycle](https://github.com/InfiniteZeroFoundation/devnet/blob/main/Documentation/Model-workflow.md)
+- [Getting Started](https://github.com/InfiniteZeroFoundation/devnet/blob/develop/Documentation/public/getting-started.md)
+- [DIN Workflow — platform contracts](https://github.com/InfiniteZeroFoundation/devnet/blob/develop/Documentation/public/workflows/din-workflow.md)
+- [Model Workflow — task contracts & training lifecycle](https://github.com/InfiniteZeroFoundation/devnet/blob/develop/Documentation/public/workflows/model-workflow.md)
 - [Contribution Guide](https://github.com/InfiniteZeroFoundation/devnet/blob/develop/Developer/CONTRIBUTING.md)
 - [Support the network on Giveth](https://giveth.io/project/infinitezero-network)
 

@@ -40,7 +40,7 @@ Slashing is executed by the model's `DINTaskCoordinator` (an authorized slasher)
 
 ## Further reading
 
-- [Auditor command reference](https://github.com/InfiniteZeroFoundation/DevNet/blob/main/Documentation/auditors.md)
+- [Auditor command reference](https://github.com/InfiniteZeroFoundation/DevNet/blob/develop/Documentation/public/roles/auditors.md)
 - [Task Contracts](Task-Contracts) — `DINTaskAuditor`, where batches, scores, and approval live
 - [Platform Contracts](Platform-Contracts) — staking, unbonding, and slashing mechanics
 - [Aggregator](Aggregator) — the other validator role, downstream of the auditors' verdict
