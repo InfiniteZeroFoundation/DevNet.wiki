@@ -14,7 +14,7 @@ DIN coordinates **federated learning** at network scale: millions of devices can
 
 > Built on Ethereum. Governed by the community. Models belong to the commons.
 
-The DevNet is live. Validator nodes are running 24/7 from Japan to Canada. This is not a simulation — it's real infrastructure, and it needs builders.
+The DevNet is real infrastructure, not a simulation, and it needs builders. **DevNet 2.0 is soon to be launched**: it brings the full cryptoeconomic layer (staking, slashing, on-chain rewards and fees) described on these pages.
 
 ## Why does it exist?
 
@@ -27,6 +27,7 @@ Most AI infrastructure is being built behind closed doors, by a handful of compa
 3. **Auditors evaluate** the submitted local models and score them, keeping low-quality or malicious contributions out of the global model.
 4. **Aggregators combine** the accepted local models into a new global model through two-tier aggregation.
 5. **Stakes keep everyone honest.** Validators (auditors and aggregators) stake DIN tokens as collateral; misbehaviour is slashed on-chain.
+6. **Rewards pay for the work.** Each GI has a DIN reward pool, funded before the GI starts. When the GI ends it is split between clients (60%), auditors (20%), aggregators (15%) and the treasury (5%), and participants claim their share on-chain.
 
 This cycle repeats in rounds called **Global Iterations (GI)**, each producing an improved global model.
 
@@ -34,26 +35,27 @@ This cycle repeats in rounds called **Global Iterations (GI)**, each producing a
 
 | Component | What it does |
 |---|---|
-| **Platform contracts** | Deployed once by the DIN-Representative: `DinCoordinator` (protocol coordination, ETH ↔ DIN exchange), `DinToken` (ERC20 utility token), `DinValidatorStake` (validator staking & slashing), `DinModelRegistry` (model registration — open-source or proprietary) |
+| **Platform contracts** | Seven upgradeable contracts deployed once by the DIN-Representative: `DinCoordinator` (ETH → DIN purchases, minting gateway, slasher registry), `DinToken` (ERC-20 utility token), `DinValidatorStake` (validator staking, slashing, jailing), `DINModelRegistry` (model admission, open-source or proprietary), `DinFeeRouter` (fee splitting), `DinTreasury` (protocol treasury) and `DinEmission` (per-GI reward subsidy) |
 | **Task contracts** | Deployed per model by its owner: `DINTaskCoordinator` and `DINTaskAuditor` run the training lifecycle for that model |
 | **`dincli`** | Python CLI through which every role — model owner, client, auditor, aggregator, DIN-Representative — interacts with the network |
 | **IPFS layer** | Stores and distributes all off-chain artifacts: model weights, service code, manifests, ABIs |
 
 ## Network roles
 
-- **DIN-Representative** (later DIN-DAO) — operates the platform-level contracts and authorizes task contracts as slashers.
+- **DIN-Representative** — operates the platform-level contracts, admits models, and authorizes task contracts as slashers. On-chain DAO governance is deferred to post-mainnet.
 - **Model owners** — deploy task contracts, register models (open-source or proprietary), and drive each Global Iteration.
 - **Clients** — train models locally on private data and submit local model updates.
-- **Auditors** — stake DIN, evaluate and score submitted local models.
-- **Aggregators** — stake DIN, combine accepted local models into the new global model.
+- **Auditors** — stake DIN, evaluate and score submitted local models (commit, then reveal).
+- **Aggregators** — stake DIN, combine accepted local models into the new global model (commit, then reveal).
 
 ## Learn more
 
 - [White Paper](https://github.com/InfiniteZeroFoundation/White-Paper)
-- [Getting Started](https://github.com/InfiniteZeroFoundation/devnet/blob/develop/Documentation/public/getting-started.md)
-- [DIN Workflow — platform contracts](https://github.com/InfiniteZeroFoundation/devnet/blob/develop/Documentation/public/workflows/din-workflow.md)
-- [Model Workflow — task contracts & training lifecycle](https://github.com/InfiniteZeroFoundation/devnet/blob/develop/Documentation/public/workflows/model-workflow.md)
-- [Contribution Guide](https://github.com/InfiniteZeroFoundation/devnet/blob/develop/Developer/CONTRIBUTING.md)
+- [Getting Started](https://github.com/InfiniteZeroFoundation/DevNet/blob/develop/Documentation/public/getting-started.md)
+- [DevNet 2.0 mechanism design](https://github.com/InfiniteZeroFoundation/DevNet/blob/develop/Developer/design/MECHANISM_DESIGN.md)
+- [DIN-Representative guide — platform contracts](https://github.com/InfiniteZeroFoundation/DevNet/blob/develop/Documentation/public/roles/dinrep.md)
+- [Model Workflow — task contracts & training lifecycle](https://github.com/InfiniteZeroFoundation/DevNet/blob/develop/Documentation/public/workflows/model-workflow.md)
+- [Contribution Guide](https://github.com/InfiniteZeroFoundation/DevNet/blob/develop/Developer/CONTRIBUTING.md)
 - [Support the network on Giveth](https://giveth.io/project/infinitezero-network)
 
 ---
